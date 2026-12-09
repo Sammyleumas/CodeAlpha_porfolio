@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Abiodun Samuel Feranmi — Creative Technologist & AI Developer building useful digital experiences."
+    />
+    <meta name="theme-color" content="#171b25" />
+    <title>Abiodun Samuel Feranmi — Creative Technologist & AI Developer</title>
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,800&f[]=jet-brains-mono@400,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("asf-theme");
+          const preferred = window.matchMedia("(prefers-color-scheme: light)")
+            .matches
+            ? "light"
+            : "dark";
+          document.documentElement.dataset.theme = saved || preferred;
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="ASF home">
+        <span class="brand-mark">ASF<span class="brand-dot">.</span></span>
+        <span class="brand-caption">DIGITAL STUDIO</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#expertise">Expertise</a
+        ><a href="#work">Projects</a><a href="#journey">Journey</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          class="theme-toggle tactile"
+          id="themeToggle"
+          type="button"
+          aria-label="Switch colour theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☼</span
+          ><span class="theme-label">Light mode</span>
+        </button>
+        <a class="header-cta tactile" href="#contact"
+          >Let's talk <span aria-hidden="true">↗</span></a
+        >
+        <button
+          class="menu-toggle tactile"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="status-pulse"></span> CREATIVE TECHNOLOGIST
+            <span class="eyebrow-line"></span> AI DEVELOPER
+          </div>
+          <p class="hero-pretitle">Hello, I'm Abiodun Samuel Feranmi.</p>
+          <h1>
+            I turn ambitious ideas into
+            <span class="text-gradient">digital reality.</span>
+          </h1>
+          <p class="hero-description">
+            I build thoughtful digital products and experiences through
+            technology, creativity and practical problem-solving.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary tactile" href="#work"
+              >Explore my work <span aria-hidden="true">↗</span></a
+            >
+            <a class="button button-secondary tactile" href="#contact"
+              >Start a conversation</a
+            >
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-number">04<span>+</span></span
+              ><span class="meta-label"
+                >Years building<br />digital experiences</span
+              >
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-number">WEB<span> / </span>AI</span
+              ><span class="meta-label"
+                >Creative technology<br />& product development</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-orbit orbit-one"></div>
+          <div class="portrait-orbit orbit-two"></div>
+          <div class="portrait-frame tactile-surface">
+            <div class="portrait-topline">
+              <span>PROFILE / 001</span><span>ASF © 2026</span>
+            </div>
+            <img
+              src="assets/abiodun-portrait.jpg"
+              alt="Portrait of Abiodun Samuel Feranmi wearing glasses and a black shirt"
+            />
+            <div class="portrait-bottomline">
+              <span>BUILDER. THINKER. CREATOR.</span
+              ><span class="portrait-arrow">↗</span>
+            </div>
+          </div>
+          <div class="float-chip chip-code">
+            <span class="chip-icon">⌘</span
+            ><span><b>Build</b><small>with purpose</small></span>
+          </div>
+          <div class="float-chip chip-ai">
+            <span class="chip-icon">✳</span
+            ><span><b>Explore</b><small>what's possible</small></span>
+          </div>
+          <div class="visual-index">01 <span>—</span> 08</div>
+        </div>
+        <a class="scroll-cue" href="#about"
+          ><span class="scroll-wheel"></span> SCROLL TO EXPLORE</a
+        >
+      </section>
+
+      <section class="intro-strip">
+        <div class="section-shell strip-inner">
+          <span class="strip-label">MY APPROACH</span>
+          <p>
+            Curiosity-led thinking. <b>Purposeful technology.</b> Experiences
+            made to matter.
+          </p>
+          <span class="strip-symbol">✳</span>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="about">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">01 / THE PERSON</span>
+            <h2>
+              More than code.<br /><span class="muted-heading"
+                >A builder's mindset.</span
+              >
+            </h2>
+          </div>
+          <p class="section-aside">
+            I enjoy the space where technology, design and real-world problems
+            meet.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card tactile-surface reveal">
+            <span class="card-overline">A LITTLE ABOUT ME</span>
+            <p class="about-lead">
+              I'm <strong>Abiodun Samuel Feranmi</strong>, a Creative
+              Technologist and AI Developer with over four years of experience
+              creating digital experiences.
+            </p>
+            <p class="body-copy">
+              My work spans web development, application development and
+              AI-powered ideas. I enjoy taking a concept from an early thought
+              to a useful, working product — combining technical execution with
+              an eye for clear, intuitive experiences.
+            </p>
+            <p class="body-copy">
+              I also enjoy sharing what I learn, helping others explore new
+              tools and making technology more approachable.
+            </p>
+            <div class="signature">Abiodun <span>✳</span></div>
+          </div>
+          <div class="about-side reveal">
+            <div class="principle-card tactile-surface">
+              <span class="principle-icon">◈</span>
+              <div>
+                <h3>Think clearly</h3>
+                <p>Understand the problem before reaching for a solution.</p>
+              </div>
+              <span class="principle-no">01</span>
+            </div>
+            <div class="principle-card tactile-surface">
+              <span class="principle-icon">⌘</span>
+              <div>
+                <h3>Build intentionally</h3>
+                <p>Make useful, reliable products with thoughtful details.</p>
+              </div>
+              <span class="principle-no">02</span>
+            </div>
+            <div class="principle-card tactile-surface">
+              <span class="principle-icon">✳</span>
+              <div>
+                <h3>Keep exploring</h3>
+                <p>Stay curious, learn continuously and share knowledge.</p>
+              </div>
+              <span class="principle-no">03</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="expertise">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">02 / WHAT I DO</span>
+            <h2>Skills with <span class="muted-heading">purpose.</span></h2>
+          </div>
+          <p class="section-aside">
+            A growing toolkit for turning complex ideas into approachable
+            digital experiences.
+          </p>
+        </div>
+        <div class="expertise-grid">
+          <article class="expertise-card tactile-surface reveal">
+            <div class="skill-icon">⌘</div>
+            <span class="card-overline">01 / DIGITAL PRODUCTS</span>
+            <h3>Web Development</h3>
+            <p>
+              Responsive websites and web experiences designed around clarity,
+              usability and performance.
+            </p>
+            <div class="skill-tags">
+              <span>HTML & CSS</span><span>JavaScript</span
+              ><span>Responsive UI</span>
+            </div>
+          </article>
+          <article class="expertise-card tactile-surface reveal">
+            <div class="skill-icon">▣</div>
+            <span class="card-overline">02 / APPLICATIONS</span>
+            <h3>App Development</h3>
+            <p>
+              Building application experiences that help people complete tasks
+              and solve practical problems.
+            </p>
+            <div class="skill-tags">
+              <span>Application UI</span><span>API integration</span
+              ><span>Prototyping</span>
+            </div>
+          </article>
+          <article class="expertise-card tactile-surface reveal">
+            <div class="skill-icon">✳</div>
+            <span class="card-overline">03 / INTELLIGENCE</span>
+            <h3>AI Development</h3>
+            <p>
+              Exploring AI-powered workflows, practical AI integrations and
+              prompt-led product experiences.
+            </p>
+            <div class="skill-tags">
+              <span>AI integration</span><span>Prompt engineering</span
+              ><span>AI workflows</span>
+            </div>
+          </article>
+          <article class="expertise-card tactile-surface reveal">
+            <div class="skill-icon">◇</div>
+            <span class="card-overline">04 / EXPERIENCE</span>
+            <h3>Creative Technology</h3>
+            <p>
+              Connecting design thinking, experimentation and technology to
+              create engaging digital products.
+            </p>
+            <div class="skill-tags">
+              <span>UI implementation</span><span>Vibe coding</span
+              ><span>Product thinking</span>
+            </div>
+          </article>
+        </div>
+        <p class="section-footnote">
+          Tools and technologies are presented as areas of practice, not
+          proficiency scores.
+        </p>
+      </section>
+
+      <section class="work-section" id="work">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div>
+              <span class="section-kicker">03 / SELECTED WORK</span>
+              <h2>Ideas made <span class="muted-heading">tangible.</span></h2>
+            </div>
+            <p class="section-aside">
+              A selection of digital projects. Explore the live experiences to
+              see each project in context.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article
+              class="project-card project-feature tactile-surface reveal"
+            >
+              <a
+                class="project-visual project-image laband-visual"
+                href="https://laband.ai.studio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit LABAND"
+                ><img
+                  src="https://image.thum.io/get/width/1400/crop/900/https://laband.ai.studio/"
+                  alt="Live website preview of LABAND Drinks"
+                  loading="lazy"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                /><span class="preview-fallback" hidden
+                  >LABAND DRINKS<br /><small>Open live website ↗</small></span
+                ><span class="visual-label">LIVE PROJECT / 01</span></a
+              >
+              <div class="project-info">
+                <div>
+                  <span class="project-type">DIGITAL PROJECT</span>
+                  <h3>LABAND</h3>
+                  <p>Explore the live project and its digital experience.</p>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://laband.ai.studio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open LABAND"
+                  >↗</a
+                >
+              </div>
+            </article>
+            <article class="project-card tactile-surface reveal">
+              <a
+                class="project-visual project-image taxi-visual"
+                href="https://sl-taxi-driver.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit SL Taxi Driver"
+                ><img
+                  src="https://image.thum.io/get/width/1400/crop/900/https://sl-taxi-driver.vercel.app/"
+                  alt="Live website preview of SL Taxi Driver"
+                  loading="lazy"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                /><span class="preview-fallback" hidden
+                  >SL TAXI DRIVER<br /><small>Open live website ↗</small></span
+                ><span class="visual-label">LIVE PROJECT / 02</span></a
+              >
+              <div class="project-info">
+                <div>
+                  <span class="project-type">MOBILITY / APP</span>
+                  <h3>SL Taxi Driver</h3>
+                  <p>Visit the driver-focused project experience.</p>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://sl-taxi-driver.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open SL Taxi Driver"
+                  >↗</a
+                >
+              </div>
+            </article>
+            <article class="project-card tactile-surface reveal">
+              <a
+                class="project-visual project-image design-visual"
+                href="https://sl-design-five.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit SL Design"
+                ><img
+                  src="https://image.thum.io/get/width/1400/crop/900/https://sl-design-five.vercel.app/"
+                  alt="Live website preview of SL Design"
+                  loading="lazy"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                /><span class="preview-fallback" hidden
+                  >SL DESIGN<br /><small>Open live website ↗</small></span
+                ><span class="visual-label">LIVE PROJECT / 03</span></a
+              >
+              <div class="project-info">
+                <div>
+                  <span class="project-type">DESIGN / CREATIVE</span>
+                  <h3>SL Design</h3>
+                  <p>A creative digital experience and design project.</p>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://sl-design-five.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open SL Design"
+                  >↗</a
+                >
+              </div>
+            </article>
+            <article class="project-card tactile-surface reveal">
+              <a
+                class="project-visual project-image invoice-visual"
+                href="https://invoicefl.base44.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit InvoiceFL"
+                ><img
+                  src="https://image.thum.io/get/width/1400/crop/900/https://invoicefl.base44.app/"
+                  alt="Live website preview of InvoiceFL"
+                  loading="lazy"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.hidden = false;
+                  "
+                /><span class="preview-fallback" hidden
+                  >INVOICEFL<br /><small>Open live website ↗</small></span
+                ><span class="visual-label">LIVE PROJECT / 04</span></a
+              >
+              <div class="project-info">
+                <div>
+                  <span class="project-type">BUSINESS TOOL</span>
+                  <h3>InvoiceFL</h3>
+                  <p>
+                    An invoicing product for creating and managing invoices.
+                  </p>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://invoicefl.base44.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open InvoiceFL"
+                  >↗</a
+                >
+              </div>
+            </article>
+          </div>
+          <div class="work-note">
+            <span>MORE IN PROGRESS</span>
+            <p>I'm always exploring new ideas and building what comes next.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="journey">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">04 / THE JOURNEY</span>
+            <h2>
+              Learning. Building. <span class="muted-heading">Sharing.</span>
+            </h2>
+          </div>
+          <p class="section-aside">
+            Experience and learning that continue to shape how I approach
+            technology.
+          </p>
+        </div>
+        <div class="journey-grid">
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-dot"></span
+              ><span class="timeline-label">PROFESSIONAL EXPERIENCE</span>
+              <h3>Web & Application Development</h3>
+              <p>
+                Over four years of experience working on digital experiences and
+                application projects.
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-dot"></span
+              ><span class="timeline-label">INTERNSHIPS</span>
+              <h3>Codveda & Code Alpha India</h3>
+              <p>
+                Internship experience in technology and software development
+                environments.
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-dot"></span
+              ><span class="timeline-label">EDUCATION & COMMUNITY</span>
+              <h3>Vibe-Coding Tutor</h3>
+              <p>
+                Sharing practical development knowledge as a tutor at SQI
+                COLLEGE OF ICT.
+              </p>
+            </article>
+          </div>
+          <div class="recognition-card tactile-surface reveal">
+            <span class="card-overline">CERTIFICATIONS & RECOGNITION</span>
+            <div class="recognition-item">
+              <span class="recognition-icon">G</span>
+              <div>
+                <b>AI Application Development</b
+                ><small>Google certificate</small>
+              </div>
+              <span class="recognition-arrow">↗</span>
+            </div>
+            <div class="recognition-item">
+              <span class="recognition-icon">G</span>
+              <div>
+                <b>Prompt Engineering</b><small>Google certification</small>
+              </div>
+              <span class="recognition-arrow">↗</span>
+            </div>
+            <div class="recognition-item">
+              <span class="recognition-icon">✦</span>
+              <div>
+                <b>Best Graduating Student</b
+                ><small>Web Development · FEDS ACADEMY</small>
+              </div>
+              <span class="recognition-arrow">↗</span>
+            </div>
+            <p class="recognition-note">
+              Certificate names and verification details can be linked when the
+              documents are added.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-band">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <div>
+              <span class="section-kicker">05 / HOW I CAN HELP</span>
+              <h2>
+                From first thought<br />to
+                <span class="muted-heading">working product.</span>
+              </h2>
+            </div>
+            <p class="section-aside">
+              I enjoy collaborating with people who want to make useful things
+              happen.
+            </p>
+          </div>
+          <div class="services-grid">
+            <div class="service-item reveal">
+              <span>01</span><b>Web experiences</b
+              ><small>Responsive websites and interfaces</small>
+            </div>
+            <div class="service-item reveal">
+              <span>02</span><b>Application concepts</b
+              ><small>Digital tools and app experiences</small>
+            </div>
+            <div class="service-item reveal">
+              <span>03</span><b>AI-powered solutions</b
+              ><small>Practical AI features and workflows</small>
+            </div>
+            <div class="service-item reveal">
+              <span>04</span><b>Technology education</b
+              ><small>Learning, guidance and knowledge sharing</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section section-shell contact-section"
+        id="contact"
+      >
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">06 / LET'S CONNECT</span>
+            <h2>
+              Have an idea?<br /><span class="muted-heading"
+                >Let's make it happen.</span
+              >
+            </h2>
+          </div>
+          <p class="section-aside">
+            Have a project, opportunity or interesting challenge? I'd be glad to
+            hear about it.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card tactile-surface reveal">
+            <span class="card-overline">DIRECT CONTACT</span
+            ><a class="contact-method" href="mailto:abiodunsamuel112@gmail.com"
+              ><span class="contact-icon">@</span
+              ><span
+                ><small>EMAIL ME</small><b>abiodunsamuel112@gmail.com</b></span
+              ><span class="contact-arrow">↗</span></a
+            ><a
+              class="contact-method"
+              href="https://wa.me/2349078076906"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="contact-icon">◉</span
+              ><span><small>WHATSAPP</small><b>Start a conversation</b></span
+              ><span class="contact-arrow">↗</span></a
+            ><a
+              class="contact-method"
+              href="https://github.com/Sammyleumas"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="contact-icon">⌘</span
+              ><span><small>GITHUB</small><b>github.com/Sammyleumas</b></span
+              ><span class="contact-arrow">↗</span></a
+            ><a
+              class="contact-method"
+              href="https://www.linkedin.com/in/abiodun-samuel-62444b3b3"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="contact-icon">in</span
+              ><span><small>LINKEDIN</small><b>Connect professionally</b></span
+              ><span class="contact-arrow">↗</span></a
+            >
+          </div>
+          <form class="contact-form tactile-surface reveal" id="contactForm">
+            <span class="card-overline">SEND A MESSAGE</span>
+            <label for="name">Your name</label
+            ><input
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="How should I address you?"
+              required
+            />
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+            <label for="subject">What is this about?</label
+            ><input
+              id="subject"
+              name="subject"
+              placeholder="Project, opportunity, collaboration..."
+              required
+            />
+            <label for="message">Your message</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell me a little about it..."
+              required
+            ></textarea>
+            <button
+              class="button button-primary tactile submit-button"
+              type="submit"
+            >
+              Prepare message <span>↗</span>
+            </button>
+            <p class="form-note" id="formNote" aria-live="polite">
+              Your email app will open with your message ready to send.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#home"
+        ><span class="brand-mark">ASF<span class="brand-dot">.</span></span
+        ><span class="brand-caption">DIGITAL STUDIO</span></a
+      >
+      <p>Designed with intention. Built with curiosity.</p>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Abiodun Samuel Feranmi</span
+        ><a href="#home">BACK TO TOP ↑</a><span>MADE TO MAKE AN IMPACT.</span>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
